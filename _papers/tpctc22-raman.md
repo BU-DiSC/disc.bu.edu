@@ -3,7 +3,7 @@ title: 'BoDS: A Benchmark on Data Sortedness'
 date: 2022-08-01 19:43:41 +0000
 tags:
 - TPCTC Workshop
-venue: ', 2022'
+venue: Proceedings of the TPC Technology Conference on Performance Evaluation & Benchmarking (TPCTC), 2022
 authors: Aneesh Raman, Konstantinos Karatsenidis, Subhadeep Sarkar, Matthaios Olma, Manos Athanassoulis
 links:
 - label: Official Page
